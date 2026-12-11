@@ -1,0 +1,6 @@
+{
+  "name": "ReServe",
+  "description": "Serving What's Needed. Saving What's Wasted. A food rescue and redistribution platform connecting surplus-food donors, NGOs, delivery partners, and buyers.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

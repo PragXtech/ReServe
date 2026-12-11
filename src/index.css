@@ -1,0 +1,135 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-sans: 'DM Sans', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+}
+
+:root {
+  --reserve-primary: #087F5B;
+  --reserve-deep: #145A43;
+  --reserve-mint: #E8F5EE;
+  --reserve-white: #FFFFFF;
+  --reserve-bg: #F6F8F7;
+  --reserve-border: #E5ECE8;
+  --reserve-text: #10241C;
+  --reserve-muted: #556960;
+}
+
+html {
+  font-family: var(--font-sans);
+  background-color: var(--reserve-bg);
+  color: var(--reserve-text);
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  margin: 0;
+  background-color: var(--reserve-bg);
+  color: var(--reserve-text);
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-num {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Primary ReServe Surfaces — Crisp single-elevation cards */
+.reserve-card {
+  background-color: #FFFFFF;
+  border: 1px solid #E5ECE8;
+  box-shadow: 0 1px 2px rgba(16, 36, 28, 0.04), 0 4px 12px rgba(16, 36, 28, 0.025);
+  transition: border-color 180ms ease, box-shadow 180ms ease, transform 180ms ease;
+}
+
+.reserve-card-hover:hover {
+  border-color: rgba(8, 127, 91, 0.28);
+  box-shadow: 0 4px 16px rgba(8, 127, 91, 0.08);
+  transform: translateY(-1px);
+}
+
+.reserve-accent-bg {
+  background-color: #087F5B;
+}
+
+.reserve-accent-strong-bg {
+  background-color: #145A43;
+}
+
+.reserve-mint-surface {
+  background-color: #E8F5EE;
+}
+
+.reserve-input {
+  width: 100%;
+  border-radius: 0.75rem;
+  border: 1px solid #D8E3DD;
+  background-color: #FFFFFF;
+  padding: 0.625rem 0.875rem;
+  font-size: 0.875rem;
+  color: #10241C;
+  transition: border-color 150ms ease, box-shadow 150ms ease;
+}
+
+.reserve-input:focus {
+  outline: none;
+  border-color: #087F5B;
+  box-shadow: 0 0 0 3px rgba(8, 127, 91, 0.12);
+}
+
+.reserve-btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: 0.75rem;
+  background-color: #087F5B;
+  color: #FFFFFF;
+  font-weight: 600;
+  font-size: 0.875rem;
+  padding: 0.625rem 1.125rem;
+  transition: background-color 150ms ease, transform 120ms ease;
+  cursor: pointer;
+}
+
+.reserve-btn-primary:hover:not(:disabled) {
+  background-color: #145A43;
+}
+
+.reserve-btn-primary:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.reserve-btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: 0.75rem;
+  background-color: #E8F5EE;
+  color: #145A43;
+  border: 1px solid rgba(8, 127, 91, 0.18);
+  font-weight: 600;
+  font-size: 0.875rem;
+  padding: 0.625rem 1.125rem;
+  transition: background-color 150ms ease, border-color 150ms ease;
+  cursor: pointer;
+}
+
+.reserve-btn-secondary:hover:not(:disabled) {
+  background-color: #d8eee2;
+  border-color: rgba(8, 127, 91, 0.35);
+}
+
+.reduced-motion *,
+.reduced-motion *::before,
+.reduced-motion *::after {
+  animation-duration: 0.01ms !important;
+  transition-duration: 0.01ms !important;
+}

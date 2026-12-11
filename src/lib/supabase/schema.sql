@@ -1,0 +1,4 @@
+-- Mirror of /supabase/migrations/20261211_001_reserve_v2_schema.sql
+-- Apply via Supabase SQL Editor or `supabase db push` to provision all 14 tables,
+-- RLS policies, `food-images` Storage bucket, and Supabase Realtime publication.
+-- See /supabase/migrations/20261211_001_reserve_v2_schema.sql for the full migration script.
